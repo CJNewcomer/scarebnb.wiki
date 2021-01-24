@@ -2,7 +2,7 @@
 
 | column name       |  data type  |  details                           |
 |:------------------|:-----------:|:-----------------------------------|
-| `id`              |  integer    | not null, primary key              |
+| `id`              |  integer    | not null, primary key, foreign key |
 | `userName`        |  string     | not null, unique                   |
 | `firstName`       |  string     | not null                           |
 | `lastName`        |  string     | not null                           |
