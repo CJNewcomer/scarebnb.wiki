@@ -34,7 +34,8 @@
 | `userId`          |  integer     | not null, unique, foreign key      |
 | `hauntingId`      |  integer     | not null, foreign key              |
 | `bookingStatus`   |  string      | not null                           |
-| `bookingDate`     |  date        | not null                           |
+| `bookingStartDate`|  date        | not null                           |
+| `bookingEndDate`  |  date        | not null                           |
 | `rating`          |  string      | not null                           |
 | `comment`         |  text(500)   | allow null                         |
 | `createdAt`       |  timestamp   | not null                           |
