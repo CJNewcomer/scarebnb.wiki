@@ -20,7 +20,7 @@
 | `locationName`    |  string      | not null, unique                   |
 | `address`         |  string      | not null                           |
 | `city`            |  string      | not null                           |
-| `state`           |  string      | not null,                          |
+| `state`           |  string      | not null                           |
 | `country`         |  string      | not null                           |
 | `description`     |  text(750)   | not null                           |
 | `imgPath`         |  string      | not null                           |
@@ -33,7 +33,7 @@
 | column name       |  data type   |  details                           |
 |:------------------|:------------:|:-----------------------------------|
 | `id`              |  integer     | not null, primary key              |
-| `userId`          |  string      | not null, unique, foreign key      |
+| `userId`          |  integer     | not null, unique, foreign key      |
 | `hauntingId`      |  integer     | not null, foreign key              |
 | `status`          |  string      | not null                           |
 | `createdAt`       |  timestamp   | not null                           |
@@ -45,7 +45,7 @@
 | column name       |  data type   |  details                           |
 |:------------------|:------------:|:-----------------------------------|
 | `id`              |  integer     | not null, primary key              |
-| `userId`          |  string      | not null, unique, foreign key      |
+| `userId`          |  integer     | not null, unique, foreign key      |
 | `hauntingId`      |  integer     | not null, foreign key              |
 | `rating`          |  string      | not null                           |
 | `comment`         |  text(500)   | allow null                         |
@@ -58,7 +58,7 @@
 | column name       |  data type   |  details                           |
 |:------------------|:------------:|:-----------------------------------|
 | `id`              |  integer     | not null, primary key              |
-| `userId`          |  string      | not null, unique, foreign key      |
+| `userId`          |  integer     | not null, unique, foreign key      |
 | `hauntingId`      |  integer     | not null, foreign key              |
 | `followId`        |  integer     | not null, foreign key              |
 | `createdAt`       |  timestamp   | not null                           |
