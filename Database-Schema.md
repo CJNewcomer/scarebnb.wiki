@@ -24,29 +24,17 @@
 | `country`         |  string      | not null                           |
 | `description`     |  text(750)   | not null                           |
 | `imgPath`         |  string      | not null                           |
-| `createdAt`       |  timestamp   | not null                           |
-| `updatedAt`       |  timestamp   | not null                           |
 
 
-## `BOOKINGS`
+## `USERHAUNTINGS`
 
 | column name       |  data type   |  details                           |
 |:------------------|:------------:|:-----------------------------------|
 | `id`              |  integer     | not null, primary key              |
 | `userId`          |  integer     | not null, unique, foreign key      |
 | `hauntingId`      |  integer     | not null, foreign key              |
-| `status`          |  string      | not null                           |
-| `createdAt`       |  timestamp   | not null                           |
-| `updatedAt`       |  timestamp   | not null                           |
-
-
-## `REVIEWS`
-
-| column name       |  data type   |  details                           |
-|:------------------|:------------:|:-----------------------------------|
-| `id`              |  integer     | not null, primary key              |
-| `userId`          |  integer     | not null, unique, foreign key      |
-| `hauntingId`      |  integer     | not null, foreign key              |
+| `bookingStatus`   |  string      | not null                           |
+| `bookingDate`     |  date        | not null                           |
 | `rating`          |  string      | not null                           |
 | `comment`         |  text(500)   | allow null                         |
 | `createdAt`       |  timestamp   | not null                           |
@@ -59,7 +47,6 @@
 |:------------------|:------------:|:-----------------------------------|
 | `id`              |  integer     | not null, primary key              |
 | `userId`          |  integer     | not null, unique, foreign key      |
-| `hauntingId`      |  integer     | not null, foreign key              |
 | `followId`        |  integer     | not null, foreign key              |
 | `createdAt`       |  timestamp   | not null                           |
 | `updatedAt`       |  timestamp   | not null                           |
