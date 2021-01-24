@@ -18,7 +18,7 @@
 |:------------------|:------------:|:-----------------------------------|
 | `id`              |  integer     | not null, primary key              |
 | `locationName`    |  string      | not null, unique                   |
-| `address`         |  varchar(255)| not null                           |
+| `address`         |  string      | not null                           |
 | `city`            |  string      | not null                           |
 | `state`           |  string      | not null,                          |
 | `country`         |  string      | not null                           |
@@ -29,3 +29,37 @@
 
 
 ## `BOOKINGS`
+
+| column name       |  data type   |  details                           |
+|:------------------|:------------:|:-----------------------------------|
+| `id`              |  integer     | not null, primary key              |
+| `userId`          |  string      | not null, unique, foreign key      |
+| `hauntingId`      |  integer     | not null, foreign key              |
+| `status`          |  string      | not null                           |
+| `createdAt`       |  timestamp   | not null                           |
+| `updatedAt`       |  timestamp   | not null                           |
+
+
+## `REVIEWS`
+
+| column name       |  data type   |  details                           |
+|:------------------|:------------:|:-----------------------------------|
+| `id`              |  integer     | not null, primary key              |
+| `userId`          |  string      | not null, unique, foreign key      |
+| `hauntingId`      |  integer     | not null, foreign key              |
+| `rating`          |  string      | not null                           |
+| `comment`         |  text(500)   | allow null                         |
+| `createdAt`       |  timestamp   | not null                           |
+| `updatedAt`       |  timestamp   | not null                           |
+
+
+## `FOLLOWS`
+
+| column name       |  data type   |  details                           |
+|:------------------|:------------:|:-----------------------------------|
+| `id`              |  integer     | not null, primary key              |
+| `userId`          |  string      | not null, unique, foreign key      |
+| `hauntingId`      |  integer     | not null, foreign key              |
+| `followId`        |  integer     | not null, foreign key              |
+| `createdAt`       |  timestamp   | not null                           |
+| `updatedAt`       |  timestamp   | not null                           |
