@@ -12,7 +12,7 @@ User Stories - *Link*
 -------------------
 List of user stories for each feature and their respective acceptance criteria.
 
-Database Schema - *Link*
+[Database Schema](https://github.com/CJNewcomer/scarebnb/wiki/Database-Schema)
 -------------------
 Schema of the PostgreSQL database using the Sequelize ORM.
 
