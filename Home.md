@@ -4,7 +4,7 @@ What is scarebnb?
 --------------------
 Scarebnb is an application where users can find haunted housing for every trip, whether a special occasion, ghost hunting, or to get away from the living.
 
-MVP Features List - *Link*
+[MVP Features List](https://github.com/CJNewcomer/scarebnb/wiki/MVP-Features-List)
 -------------------
 List of features needed for the minimum viable product, MVP.
 
