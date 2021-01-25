@@ -16,6 +16,7 @@
 * Sequelize hasMany UserHauntings association (bookings, ratings, comments)
 
 
+
 ## `HAUNTINGS`
 
 | column name       |  data type   |  details                           |
@@ -33,6 +34,7 @@
 * Unique index on locationName
 * Sequelize belongsToMany UserHauntings through UserHauntings association
 * Sequelize hasMany UserHauntings association (bookings, ratings, comments)
+
 
 
 ## `USERHAUNTINGS`
@@ -54,6 +56,7 @@
 * hauntingId references Hauntings table
 * Sequelize belongsTo Users association
 * Sequelize belongsTo UserHauntings 
+
 
 
 ## `FOLLOWS`
