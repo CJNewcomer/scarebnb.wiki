@@ -16,7 +16,7 @@ List of user stories for each feature and their respective acceptance criteria.
 -------------------
 Schema of the PostgreSQL database using the Sequelize ORM.
 
-API Documentation - *Link*
+[API Documentation](https://github.com/CJNewcomer/scarebnb/wiki/API-Documentation)
 -------------------
 API routes that return JSON and used by the frontend routes for accessing the database from the backend.
 
