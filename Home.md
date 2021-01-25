@@ -20,6 +20,6 @@ API Documentation - *Link*
 -------------------
 API routes that return JSON and used by the frontend routes for accessing the database from the backend.
 
-Frontend Routes - *Link*
+[Front End Routes](https://github.com/CJNewcomer/scarebnb/wiki/Frontend-Routes)
 -------------------
 Routes that return an HTML page that the user can interact with.
