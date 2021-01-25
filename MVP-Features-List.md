@@ -21,7 +21,7 @@
 * Logged in Users can edit their Reviews
 * Logged in Users can delete their Reviews
 
-### 5. Search w/Google Maps
+### 5. Search 
 * All Users will be able to search for Haunting locations and by host name
 * All Users will be able to search for type of Haunting location
 
@@ -39,8 +39,11 @@
 * Discussion of two challenges faced and how they were solved
 * Code snippets to highlight the best code
 
-### 8. BONUS - Follows/Followings
+### 8. BONUS - Creating/Adding a Haunting
+* Logged in Users can create a Haunting (listing) of their own and become a host
+
+### 9. BONUS - Follows/Followings
 * Logged in Users can follow Hosts of each Haunting
 
-### 9. BONUS - Creating/Adding a Haunting
-* Logged in Users can create a Haunting (listing) of their own and become a host
+### 10. BONUS - Google Map Search
+* Implement map search function with Google Search API (latitude/longitude coordinates)
