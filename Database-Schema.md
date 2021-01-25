@@ -12,6 +12,7 @@
 | `updatedAt`       |  timestamp  | not null                           |
 
 * Unique index on userName
+* Unique index on email
 * Sequelize belongsToMany UserHauntings through UserHauntings association
 * Sequelize hasMany UserHauntings association (bookings, ratings, comments)
 
