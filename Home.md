@@ -1,1 +1,25 @@
 Welcome to the scarebnb wiki!
+
+What is scarebnb?
+--------------------
+Scarebnb is an application where users can find haunted housing for every trip, whether a special occasion, ghost hunting, or to get away from the living.
+
+MVP Features List - *Link*
+-------------------
+List of features needed for the minimum viable product, MVP.
+
+User Stories - *Link*
+-------------------
+List of user stories for each feature and their respective acceptance criteria.
+
+Database Schema - *Link*
+-------------------
+Schema of the PostgreSQL database using the Sequelize ORM.
+
+API Documentation - *Link*
+-------------------
+API routes that return JSON and used by the frontend routes for accessing the database from the backend.
+
+Frontend Routes - *Link*
+-------------------
+Routes that return an HTML page that the user can interact with.
