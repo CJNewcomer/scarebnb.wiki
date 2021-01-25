@@ -21,7 +21,7 @@
 | column name       |  data type   |  details                           |
 |:------------------|:------------:|:-----------------------------------|
 | `id`              |  integer     | not null, primary key              |
-| `statusId         |  integer     | not null, foreign key              |
+| `statusId`        |  integer     | not null, foreign key              |
 | `locationName`    |  string      | not null, unique                   |
 | `address`         |  string      | not null                           |
 | `city`            |  string      | not null                           |
@@ -42,7 +42,7 @@
 | `id`              |  integer     | not null, primary key              |
 | `userId`          |  integer     | not null, unique, foreign key      |
 | `hauntingId`      |  integer     | not null, foreign key              |
-| `statusId         |  integer     | not null, foreign key              |
+| `statusId`        |  integer     | not null, foreign key              |
 | `bookingStartDate`|  date        | not null                           |
 | `bookingEndDate`  |  date        | not null                           |
 | `rating`          |  string      | not null                           |
