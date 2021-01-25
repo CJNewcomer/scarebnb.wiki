@@ -41,7 +41,7 @@ As a user I want to be able to view a page dedicated to a single Haunting. When 
 ## Acceptance Criteria
 
 # Create Bookings
-As a logged in user, I want to be able to book a particular Haunting, if it is available (statusId), on the individual Haunting's profile page and my user profile page.
+As a logged in user, I want to be able to book a particular Haunting, if it is available (statusId), on the individual Haunting's profile page.
 
 ## Questions
 ## Acceptance Criteria
