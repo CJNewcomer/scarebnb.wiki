@@ -8,7 +8,7 @@ Scarebnb is an application where users can find haunted housing for every trip, 
 -------------------
 List of features needed for the minimum viable product, MVP.
 
-User Stories - *Link*
+[User Stories](https://github.com/CJNewcomer/scarebnb/wiki/User-Stories)
 -------------------
 List of user stories for each feature and their respective acceptance criteria.
 
