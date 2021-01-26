@@ -23,7 +23,7 @@
 | `id`              |  integer     | not null, primary key              |
 | `statusId`        |  integer     | not null, foreign key              |
 | `locationName`    |  string      | not null, unique                   |
-| `address`         |  string      | not null                           |
+| `address`         |  string      | allow null                         |
 | `city`            |  string      | not null                           |
 | `state`           |  string      | not null                           |
 | `country`         |  string      | not null                           |
