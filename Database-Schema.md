@@ -46,7 +46,7 @@
 | `statusId`        |  integer     | not null, foreign key              |
 | `bookingStartDate`|  date        | not null                           |
 | `bookingEndDate`  |  date        | not null                           |
-| `rating`          |  string      | not null                           |
+| `rating`          |  integer     | not null                           |
 | `comment`         |  text(500)   | allow null                         |
 | `createdAt`       |  timestamp   | not null                           |
 | `updatedAt`       |  timestamp   | not null                           |
