@@ -41,7 +41,7 @@
 | column name       |  data type   |  details                           |
 |:------------------|:------------:|:-----------------------------------|
 | `id`              |  integer     | not null, primary key              |
-| `userId`          |  integer     | not null, unique, foreign key      |
+| `userId`          |  integer     | not null, foreign key              |
 | `hauntingId`      |  integer     | not null, foreign key              |
 | `statusId`        |  integer     | not null, foreign key              |
 | `bookingStartDate`|  date        | not null                           |
