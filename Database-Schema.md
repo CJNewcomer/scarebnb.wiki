@@ -28,6 +28,7 @@
 | `state`           |  string      | not null                           |
 | `country`         |  string      | not null                           |
 | `description`     |  text(750)   | not null                           |
+| `price`           |  integer     | not null                           |
 | `imgPath`         |  string      | not null                           |
 
 * Unique index on locationName
