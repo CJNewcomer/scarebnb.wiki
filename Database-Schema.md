@@ -21,7 +21,7 @@
 | column name       |  data type   |  details                           |
 |:------------------|:------------:|:-----------------------------------|
 | `id`              |  integer     | not null, primary key              |
-| `statusId`        |  integer     | not null, foreign key              |
+| `statusId`        |  integer     | not null                           |
 | `locationName`    |  string      | not null, unique                   |
 | `address`         |  string      | allow null                         |
 | `city`            |  string      | not null                           |
