@@ -55,7 +55,7 @@
 * userId references Users table
 * hauntingId references Hauntings table
 * Sequelize belongsTo Users association
-* Sequelize belongsTo UserHauntings 
+* Sequelize belongsTo Hauntings association
 
 
 
