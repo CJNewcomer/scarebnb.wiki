@@ -11,7 +11,7 @@
 
 * Unique index on userName
 * Unique index on email
-* Sequelize belongsToMany UserHauntings through UserHauntings association
+* Sequelize belongsToMany Hauntings through UserHauntings association
 * Sequelize hasMany UserHauntings association (bookings, ratings, comments)
 
 
@@ -32,7 +32,7 @@
 | `imgPath`         |  string      | not null                           |
 
 * Unique index on locationName
-* Sequelize belongsToMany UserHauntings through UserHauntings association
+* Sequelize belongsToMany Users through UserHauntings association
 * Sequelize hasMany UserHauntings association (bookings, ratings, comments)
 
 
@@ -55,9 +55,6 @@
 * userId references Users table
 * hauntingId references Hauntings table
 * statusId references Hauntings table
-* Sequelize belongsTo Users association
-* Sequelize belongsTo Hauntings association
-
 
 
 ## `FOLLOWS`
